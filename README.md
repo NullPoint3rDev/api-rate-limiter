@@ -1,6 +1,18 @@
+<div align="center">
+
 # API Rate Limiter
 
-A Spring Boot application with rate limiting: per-IP request limits with in-memory and Redis backends, Prometheus metrics, and Grafana dashboards.
+[![Java](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white)](https://openjdk.org/)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2-6DB33F?logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+A Spring Boot application with **rate limiting**: per-IP request limits with in-memory and Redis backends, Prometheus metrics, and Grafana dashboards.
+
+**[Features](#features)** • **[Quick start](#quick-start)** • **[Configuration](#configuration)** • **[API](#api)**
+
+</div>
+
+---
 
 ## Stack
 
@@ -23,6 +35,16 @@ A Spring Boot application with rate limiting: per-IP request limits with in-memo
 - JDK 21, Gradle (or the included wrapper)
 - For Redis mode: a running Redis instance
 - For the full stack: Docker and Docker Compose
+
+## Quick start
+
+```bash
+git clone https://github.com/NullPoint3rDev/api-rate-limiter.git
+cd api-rate-limiter
+docker compose up --build
+```
+
+Then open http://localhost:8080/api/ping and http://localhost:3001 (Grafana: `admin` / `admin`).
 
 ## Running
 
